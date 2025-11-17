@@ -1,0 +1,49 @@
+@options
+@packages
+-encoding
+'UTF-8'
+-protected
+-source
+'21'
+-sourcepath
+'C:/Users/skoldator/IdeaProjects/Library/src/main/java'
+-author
+-bottom
+'Copyright &#169; 2025. All rights reserved.'
+-charset
+'UTF-8'
+-d
+'C:/Users/skoldator/IdeaProjects/Library/target/site/apidocs'
+-docencoding
+'UTF-8'
+-doctitle
+'Library 1.0-SNAPSHOT API'
+-use
+-version
+-windowtitle
+'Library 1.0-SNAPSHOT API'
+models
+ui
+utilities
+C:\Users\skoldator\IdeaProjects\Library\src\main\java = 1763300193624
+C:\Users\skoldator\IdeaProjects\Library\target\site\apidocs\allclasses-index.html = 1763336819205
+C:\Users\skoldator\IdeaProjects\Library\target\site\apidocs\allpackages-index.html = 1763336819214
+C:\Users\skoldator\IdeaProjects\Library\target\site\apidocs\copy.svg = 1763336819321
+C:\Users\skoldator\IdeaProjects\Library\target\site\apidocs\element-list = 1763336818863
+C:\Users\skoldator\IdeaProjects\Library\target\site\apidocs\help-doc.html = 1763336819300
+C:\Users\skoldator\IdeaProjects\Library\target\site\apidocs\index-all.html = 1763336819272
+C:\Users\skoldator\IdeaProjects\Library\target\site\apidocs\index.html = 1763336819166
+C:\Users\skoldator\IdeaProjects\Library\target\site\apidocs\link.svg = 1763336819325
+C:\Users\skoldator\IdeaProjects\Library\target\site\apidocs\member-search-index.js = 1763336819226
+C:\Users\skoldator\IdeaProjects\Library\target\site\apidocs\module-search-index.js = 1763336819217
+C:\Users\skoldator\IdeaProjects\Library\target\site\apidocs\overview-summary.html = 1763336819286
+C:\Users\skoldator\IdeaProjects\Library\target\site\apidocs\overview-tree.html = 1763336819157
+C:\Users\skoldator\IdeaProjects\Library\target\site\apidocs\package-search-index.js = 1763336819220
+C:\Users\skoldator\IdeaProjects\Library\target\site\apidocs\script.js = 1763336819318
+C:\Users\skoldator\IdeaProjects\Library\target\site\apidocs\search-page.js = 1763336819338
+C:\Users\skoldator\IdeaProjects\Library\target\site\apidocs\search.html = 1763336819281
+C:\Users\skoldator\IdeaProjects\Library\target\site\apidocs\search.js = 1763336819334
+C:\Users\skoldator\IdeaProjects\Library\target\site\apidocs\serialized-form.html = 1763336818966
+C:\Users\skoldator\IdeaProjects\Library\target\site\apidocs\stylesheet.css = 1763336819307
+C:\Users\skoldator\IdeaProjects\Library\target\site\apidocs\tag-search-index.js = 1763336819230
+C:\Users\skoldator\IdeaProjects\Library\target\site\apidocs\type-search-index.js = 1763336819223
